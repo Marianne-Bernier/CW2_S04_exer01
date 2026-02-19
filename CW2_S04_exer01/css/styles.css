@@ -1,0 +1,166 @@
+/* BODY */
+
+html{
+    box-sizing: border-box;
+}
+
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+
+.wrapper{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* TYPOGRAPHIES */
+
+h1{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 6rem;
+    font-weight: 900;
+    letter-spacing: 30px;
+    color: #FFFFFF;
+}
+
+h2{
+    font-family: "Lato", sans-serif;
+    font-size: 3rem;
+    font-weight: 100;
+    letter-spacing: 2.6px;
+    color: #000000;
+    min-width: 1100px;
+}
+
+a{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 2.25rem;
+    font-weight: normal;
+    color: #000000;
+
+    text-decoration: none;
+}
+
+.rond{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.875rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #D35400;
+    background-color: white;
+
+    border: 5px solid #D35400;
+    border-radius: 100%;
+    height: 210px;
+    width: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h3{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-size: 2.23rem;
+    line-height: 6;
+}
+
+p{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.25rem;
+    font-weight: normal;
+    color: #000000;
+    line-height: 40px;
+}
+
+footer p{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* HEADER */
+
+header{
+    background-color: #34495E;
+    height: 200px;
+}
+
+h1{
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 40px;
+}
+
+/* SLOGAN */
+
+h2{
+    text-align: right;
+}
+
+/* ARTICLE */
+
+.article{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    width: 1100px;
+}
+
+.gauche{
+    justify-content: flex-start;
+}
+
+.droite{
+    justify-content: flex-end;
+}
+
+.article:hover{
+    background-color: #BDC3C7;
+}
+
+/* INFO */
+
+.info .wrapper{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.paragraphe{
+    width: 470px;
+    align-items: baseline;
+}
+
+
+/* FOOTER */
+
+footer{
+    background-color: #2980B9;
+}
+
+footer .wrapper{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.material-symbols-outlined{
+    border: 3px solid #BDC3C7;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
